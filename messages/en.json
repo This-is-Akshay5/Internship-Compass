@@ -1,0 +1,110 @@
+{
+  "Header": {
+    "title": "Internship Compass",
+    "home": "Home",
+    "internships": "Internships",
+    "roadmaps": "Roadmaps"
+  },
+  "InternshipFinder": {
+    "title": "Find Your <span>Perfect Internship</span>",
+    "description": "Tell us about yourself, and our AI will find the perfect internship opportunities for you from thousands of listings.",
+    "profileTitle": "Create Your Profile",
+    "recommendationsTitle": "Recommended for You"
+  },
+  "InternshipForm": {
+    "educationLabel": "Education Level",
+    "educationPlaceholder": "Select your education level",
+    "educationLevels": {
+      "High School": "High School",
+      "Diploma": "Diploma",
+      "Bachelor's Degree": "Bachelor's Degree",
+      "Master's Degree": "Master's Degree",
+      "PhD": "PhD",
+      "Other": "Other"
+    },
+    "skillsLabel": "Skills",
+    "skillsPlaceholder": "e.g., Python, Graphic Design",
+    "interestsLabel": "Sectors of Interest",
+    "sectorInterests": {
+      "Technology": "Technology",
+      "Healthcare": "Healthcare",
+      "Finance": "Finance",
+      "Education": "Education",
+      "Manufacturing": "Manufacturing",
+      "Arts & Entertainment": "Arts & Entertainment",
+      "Social Sector": "Social Sector",
+      "Agriculture": "Agriculture",
+      "Government": "Government"
+    },
+    "locationLabel": "Preferred Location",
+    "locationPlaceholder": "e.g., Delhi, Mumbai, or Remote",
+    "submit": "Find Internships",
+    "submitting": "Finding Internships..."
+  },
+  "RecommendationList": {
+    "emptyTitle": "Find Your Perfect Internship",
+    "emptyDescription": "Fill out the form to get personalized, AI-powered recommendations.",
+    "errorTitle": "Something went wrong",
+    "noRecommendationsTitle": "No Recommendations Found",
+    "noRecommendationsDescription": "We couldn't find any internships matching your profile. Try broadening your criteria."
+  },
+  "RecommendationCard": {
+    "match": "{percentage}% Match",
+    "relevance": "Relevance",
+    "whyMatch": "Why it's a match",
+    "viewInternship": "View Internship"
+  },
+  "RoadmapGenerator": {
+    "title": "Chart Your <span>Career Path</span>",
+    "description": "Enter your fields of interest and our AI will generate a personalized career roadmap to guide you.",
+    "interestsTitle": "Your Interests",
+    "roadmapTitle": "Your AI-Generated Roadmap"
+  },
+  "RoadmapForm": {
+    "interestsLabel": "Your Interests",
+    "interestsPlaceholder": "e.g., AI, Web Development, Marketing",
+    "submit": "Generate Roadmap",
+    "submitting": "Generating Roadmap..."
+  },
+  "RoadmapDisplay": {
+    "emptyTitle": "Plan Your Future",
+    "emptyDescription": "Enter your interests to get a personalized, AI-generated career roadmap.",
+    "errorTitle": "Something went wrong",
+    "noRoadmapTitle": "Could not generate a roadmap",
+    "noRoadmapDescription": "We couldn't generate a roadmap for the selected interests. Please try again.",
+    "skillsTitle": "Skills to Learn",
+    "projectsTitle": "Project Ideas"
+  },
+  "EligibilityCriteria": {
+    "title": "Are you <span>Eligible</span>?",
+    "age": {
+      "title": "Age",
+      "description": "21-24 Years"
+    },
+    "jobStatus": {
+      "title": "Job Status",
+      "description": "Not Employed Full Time"
+    },
+    "education": {
+      "title": "Education",
+      "description": "Not Enrolled Full Time"
+    },
+    "family": {
+      "title": "Family (Self/ Spouse / Parents)",
+      "condition1": "No one is Earning more than ₹8 Lakhs PA",
+      "condition2": "No Member has a Govt. Job"
+    }
+  },
+  "CoreBenefits": {
+    "title": "Core Benefits for <span>PM Internship Scheme</span>",
+    "experience": "12 months real-life experience in India's top companies",
+    "assistance": "Monthly assistance of ₹4500 by Government of India and ₹500 by Industry",
+    "grant": "One-time Grant of ₹6000 for incidentals",
+    "sectors": "Select from Various Sectors and from top Companies of India",
+    "officialWebsite": "Prime Minister Internship Scheme Official Website"
+  },
+  "HomePage": {
+    "title": "Internship Compass - Hack_Veritas",
+    "description": "An AI powered Internship Recommendation Engine for PM Internship Scheme"
+  }
+}

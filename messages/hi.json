@@ -1,0 +1,110 @@
+{
+  "Header": {
+    "title": "इंटर्नशिप कंपास",
+    "home": "होम",
+    "internships": "इंटर्नशिप",
+    "roadmaps": "रोडमैप"
+  },
+  "InternshipFinder": {
+    "title": "अपनी <span>सही इंटर्नशिप</span> ढूंढें",
+    "description": "हमें अपने बारे में बताएं, और हमारा AI हज़ारों लिस्टिंग में से आपके लिए सही इंटर्नशिप के अवसर ढूंढेगा।",
+    "profileTitle": "अपनी प्रोफ़ाइल बनाएं",
+    "recommendationsTitle": "आपके लिए अनुशंसित"
+  },
+  "InternshipForm": {
+    "educationLabel": "शिक्षा का स्तर",
+    "educationPlaceholder": "अपना शिक्षा स्तर चुनें",
+    "educationLevels": {
+      "High School": "हाई स्कूल",
+      "Diploma": "डिप्लोमा",
+      "Bachelor's Degree": "बैचलर डिग्री",
+      "Master's Degree": "मास्टर डिग्री",
+      "PhD": "पीएचडी",
+      "Other": "अन्य"
+    },
+    "skillsLabel": "कौशल",
+    "skillsPlaceholder": "जैसे, पायथन, ग्राफिक डिजाइन",
+    "interestsLabel": "रुचि के क्षेत्र",
+    "sectorInterests": {
+      "Technology": "प्रौद्योगिकी",
+      "Healthcare": "स्वास्थ्य सेवा",
+      "Finance": "वित्त",
+      "Education": "शिक्षा",
+      "Manufacturing": "विनिर्माण",
+      "Arts & Entertainment": "कला और मनोरंजन",
+      "Social Sector": "सामाजिक क्षेत्र",
+      "Agriculture": "कृषि",
+      "Government": "सरकार"
+    },
+    "locationLabel": "पसंदीदा स्थान",
+    "locationPlaceholder": "जैसे, दिल्ली, मुंबई, या रिमोट",
+    "submit": "इंटर्नशिप ढूंढें",
+    "submitting": "इंटर्नशिप ढूंढी जा रही है..."
+  },
+  "RecommendationList": {
+    "emptyTitle": "अपनी सही इंटर्नship ढूंढें",
+    "emptyDescription": "व्यक्तिगत, AI-संचालित सिफारिशें प्राप्त करने के लिए फ़ॉर्म भरें।",
+    "errorTitle": "कुछ गलत हो गया",
+    "noRecommendationsTitle": "कोई सिफारिश नहीं मिली",
+    "noRecommendationsDescription": "हमें आपकी प्रोफ़ाइल से मेल खाने वाली कोई इंटर्नशिप नहीं मिली। अपने मानदंडों को व्यापक बनाने का प्रयास करें।"
+  },
+  "RecommendationCard": {
+    "match": "{percentage}% मेल",
+    "relevance": "प्रासंगिकता",
+    "whyMatch": "यह एक मैच क्यों है",
+    "viewInternship": "इंटर्नशिप देखें"
+  },
+  "RoadmapGenerator": {
+    "title": "अपना <span>करियर पथ</span> चार्ट करें",
+    "description": "अपनी रुचि के क्षेत्र दर्ज करें और हमारा AI आपको मार्गदर्शन देने के लिए एक व्यक्तिगत करियर रोडमैप तैयार करेगा।",
+    "interestsTitle": "आपकी रुचियाँ",
+    "roadmapTitle": "आपका AI-जनित रोडमैप"
+  },
+  "RoadmapForm": {
+    "interestsLabel": "आपकी रुचियाँ",
+    "interestsPlaceholder": "जैसे, AI, वेब डेवलपमेंट, मार्केटिंग",
+    "submit": "रोडमैप बनाएं",
+    "submitting": "रोडमैप बनाया जा रहा है..."
+  },
+  "RoadmapDisplay": {
+    "emptyTitle": "अपने भविष्य की योजना बनाएं",
+    "emptyDescription": "एक व्यक्तिगत, AI-जनित करियर रोडमैप प्राप्त करने के लिए अपनी रुचियों को दर्ज करें।",
+    "errorTitle": "कुछ गलत हो गया",
+    "noRoadmapTitle": "रोडमैप नहीं बनाया जा सका",
+    "noRoadmapDescription": "हम चयनित रुचियों के लिए रोडमैप नहीं बना सके। कृपया फिर से प्रयास करें।",
+    "skillsTitle": "सीखने के लिए कौशल",
+    "projectsTitle": "परियोजना विचार"
+  },
+  "EligibilityCriteria": {
+    "title": "क्या आप <span>योग्य</span> हैं?",
+    "age": {
+      "title": "आयु",
+      "description": "21-24 वर्ष"
+    },
+    "jobStatus": {
+      "title": "नौकरी की स्थिति",
+      "description": "पूर्णकालिक नियोजित नहीं"
+    },
+    "education": {
+      "title": "शिक्षा",
+      "description": "पूर्णकालिक नामांकित नहीं"
+    },
+    "family": {
+      "title": "परिवार (स्वयं/पति/पत्नी/माता-पिता)",
+      "condition1": "कोई भी ₹8 लाख प्रति वर्ष से अधिक नहीं कमा रहा है",
+      "condition2": "किसी भी सदस्य के पास सरकारी नौकरी नहीं है"
+    }
+  },
+  "CoreBenefits": {
+    "title": "पीएम इंटर्नशिप योजना के <span>मुख्य लाभ</span>",
+    "experience": "भारत की शीर्ष कंपनियों में 12 महीने का वास्तविक जीवन का अनुभव",
+    "assistance": "भारत सरकार द्वारा ₹4500 और उद्योग द्वारा ₹500 की मासिक सहायता",
+    "grant": "आकस्मिक खर्चों के लिए ₹6000 का एकमुश्त अनुदान",
+    "sectors": "विभिन्न क्षेत्रों और भारत की शीर्ष कंपनियों में से चयन करें",
+    "officialWebsite": "प्रधानमंत्री इंटर्नशिप योजना आधिकारिक वेबसाइट"
+  },
+  "HomePage": {
+    "title": "इंटर्नशिप कंपास - हैक_वेरिटास",
+    "description": "पीएम इंटर्नशिप योजना के लिए एक एआई संचालित इंटर्नशिप सिफारिश इंजन"
+  }
+}
